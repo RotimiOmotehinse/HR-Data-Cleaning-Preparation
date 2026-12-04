@@ -145,7 +145,9 @@ The Excel worksheet documenting the identified data quality issues, affected rec
 
 The structured and standardised employee dataset produced after cleaning and transformation using Power Query.
 
-![Cleaned Employee Dataset](https://github.com/user-attachments/assets/278baf1d-47e4-4202-95d3-fd2b2af52950)
+![Cleaned Employee Dataset](https://github.com/user-attachments/assets/6680ef40-9ceb-4bd0-bd8e-0b1a094b4ef0)
+
+
 
 ## 7. Data Cleaning and Transformation
 
