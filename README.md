@@ -1,3 +1,8 @@
+<img width="1163" height="568" alt="Raw_Employee_dataset pic" src="https://github.com/user-attachments/assets/147346a0-4aa3-46ea-8e3f-a860ca511648" />
+<img width="1283" height="572" alt="Employee_Cleaned_Data" src="https://github.com/user-attachments/assets/278baf1d-47e4-4202-95d3-fd2b2af52950" />
+<img width="1204" height="460" alt="Data_Quality_Assessment" src="https://github.com/user-attachments/assets/17b7e235-2757-42e7-9e02-617202442859" />
+
+
 # HR Data Cleaning & Preparation
 
 ## 1. Project Overview
@@ -129,19 +134,19 @@ This section presents the key datasets and working files used and produced durin
 
 The original employee dataset obtained from Kaggle before cleaning or transformation.
 
-![Raw Employee Dataset](images/Raw_Employee_Dataset.png)
+![Raw Employee Dataset](<img width="1163" height="568" alt="Raw_Employee_dataset pic" src="https://github.com/user-attachments/assets/147346a0-4aa3-46ea-8e3f-a860ca511648" />)
 
 ### 6.2 Data Quality Assessment
 
 The Excel worksheet documenting the identified data quality issues, affected records, proposed actions, and cleaning decisions.
 
-![Data Quality Assessment](images/Data_Quality_Assessment.png)
+![Data Quality Assessment](<img width="1204" height="460" alt="Data_Quality_Assessment" src="https://github.com/user-attachments/assets/17b7e235-2757-42e7-9e02-617202442859" />)
 
 ### 6.3 Cleaned Employee Dataset
 
 The structured and standardised employee dataset produced after cleaning and transformation using Power Query.
 
-![Cleaned Employee Dataset](images/Cleaned_Employee_Dataset.png)
+![Cleaned Employee Dataset](<img width="1283" height="572" alt="Employee_Cleaned_Data" src="https://github.com/user-attachments/assets/278baf1d-47e4-4202-95d3-fd2b2af52950" />)
 
 *Note: The images above are preview placeholders. Replace the paths with the actual image filenames and folders uploaded to this repository.*
 
