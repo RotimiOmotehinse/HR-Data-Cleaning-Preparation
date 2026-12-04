@@ -6,7 +6,7 @@ This project focuses on assessing, cleaning, transforming, and validating a mess
 
 The dataset contains employee information with several data quality issues, including missing values, invalid salary entries, inconsistent formatting, negative phone number values, and a combined department and region column.
 
-The goal of this project was to improve the structure, consistency, and reliability of the dataset by identifying data quality issues, applying appropriate cleaning techniques, and preparing the data for future HR analysis and reporting.
+The objective was to improve the structure, consistency, and reliability of the dataset by identifying data quality issues, applying appropriate cleaning techniques, and preparing the data for future HR analysis and reporting.
 
 ## 2. Project Objectives
 
@@ -58,14 +58,16 @@ The original dataset contained the following 12 columns:
 
 During the cleaning process, the `Department_Region` column was split into two separate columns: `Department` and `Region`.
 
-This resulted in a final dataset containing 13 columns.
+This transformation increased the total number of columns from 12 to 13.
 
 ## 4. Tools and Technologies
 
 ### Microsoft Excel
-Used for initial data inspection, data quality assessment, and validation.
+
+Microsoft Excel was used for initial data inspection, data quality assessment, documentation, and validation.
 
 Key skills applied:
+
 - Data inspection and profiling.
 - Identifying missing values.
 - Identifying duplicate records.
@@ -75,9 +77,11 @@ Key skills applied:
 - Performing validation checks.
 
 ### Power Query
-Used for cleaning, standardising, and transforming the employee dataset.
+
+Power Query was used for cleaning, standardising, and transforming the employee dataset.
 
 Key skills applied:
+
 - Handling missing and invalid values.
 - Replacing invalid entries with null values.
 - Splitting columns.
@@ -161,7 +165,7 @@ The Salary column contained 24 entries recorded as `N/A`.
 
 These invalid text entries were converted to null values to ensure that the column contained numerical salary values where available.
 
-The affected employee records were retained rather than deleted.
+The affected employee records were retained rather than deleted. The resulting null values indicate that salary information was unavailable for those records.
 
 ### 7.3 Splitting Department and Region
 
@@ -186,13 +190,13 @@ Text standardisation was applied to relevant fields.
 
 The phone number values originally contained negative signs.
 
-The negative signs were removed as part of the standardisation process, and the Phone column was treated as text to preserve phone number formatting and prevent unwanted numerical calculations.
+The negative signs were removed as part of the cleaning process, and the Phone column was stored as text to preserve phone number formatting and prevent unwanted numerical calculations.
 
 ### 7.6 Standardising Join_Date
 
 The Join_Date column was reviewed and standardised to provide a consistent date representation.
 
-The column was assigned an appropriate date data type to support date-related operations and future analysis.
+The column was assigned the Date data type to support date-related operations and future analysis.
 
 ### 7.7 Correcting Data Types
 
@@ -225,7 +229,7 @@ The validation process focused on the following areas:
 - **Duplicate validation:** Checking for exact duplicate rows and duplicate Employee_ID values.
 - **Department and Region validation:** Confirming that the combined column was successfully split into two separate fields.
 - **Salary validation:** Checking that the available salary values were numerical and that invalid `N/A` entries no longer remained.
-- **Phone number validation:** Checking that the unwanted negative signs were removed and that phone values were stored as text.
+- **Phone number validation:** Checking that the negative signs were removed and that phone values were stored as text.
 - **Date validation:** Checking that Join_Date values were recognised as dates and consistently represented.
 - **Text standardisation validation:** Reviewing names, email addresses, and categorical fields for formatting inconsistencies.
 - **Data type validation:** Confirming that the columns had appropriate data types.
@@ -245,11 +249,14 @@ The summary compares the original dataset with the cleaned dataset across key da
 | Total Columns | 12 | 13 |
 | Missing Age Values | 211 | 211 |
 | Invalid Salary N/A Entries | 24 | 0 |
+| Null Salary Values from N/A Entries | 0 | 24 |
 | Exact Duplicate Rows | 0 | 0 |
 | Duplicate Employee_IDs | 0 | 0 |
 | Combined Department_Region Column | 1 | 0 |
 | Separate Department and Region Columns | 0 | 2 |
 | Negative Phone Values | 1,020 | 0 |
+
+The comparison shows that the dataset was successfully restructured from 12 to 13 columns, with the combined Department_Region field separated into Department and Region. The 211 missing Age values were intentionally retained, while the 24 invalid Salary entries were converted to null values. No employee records were removed during the cleaning process.
 
 ## 10. Project Outcomes and Business Relevance
 
