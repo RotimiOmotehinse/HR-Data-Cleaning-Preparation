@@ -251,8 +251,6 @@ The summary compares the original dataset with the cleaned dataset across key da
 | Separate Department and Region Columns | 0 | 2 |
 | Negative Phone Values | 1,020 | 0 |
 
-*The after-cleaning figures should be confirmed against the completed validation checks before publication. The missing Age values were intentionally retained, while the Salary N/A entries were converted to null values.*
-
 ## 10. Project Outcomes and Business Relevance
 
 The project improved the structure, consistency, and usability of the original employee dataset.
