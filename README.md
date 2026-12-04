@@ -1,103 +1,163 @@
-# HR-Data-Cleaning-Preparation
+# HR Data Cleaning & Preparation
 
 ## 1. Project Overview
 
-This project focuses on assessing, cleaning, and preparing a messy employee dataset for reliable HR analysis and reporting.
+This project focuses on assessing, cleaning, transforming, and validating a messy HR employee dataset using Microsoft Excel and Power Query.
 
 The dataset contains employee information with several data quality issues, including missing values, invalid salary entries, inconsistent formatting, negative phone number values, and a combined department and region column.
 
-Using Microsoft Excel and Power Query, I carried out an initial data quality assessment, applied appropriate cleaning and transformation steps, and performed validation checks to improve the structure, consistency, and reliability of the dataset.
-
-The objective was to transform the original raw employee dataset into a cleaner, more structured dataset that can serve as a reliable foundation for future HR analysis and reporting.
+The goal of this project was to improve the structure, consistency, and reliability of the dataset by identifying data quality issues, applying appropriate cleaning techniques, and preparing the data for future HR analysis and reporting.
 
 ## 2. Project Objectives
 
 The main objectives of this project were to:
 
-- Examine the raw employee dataset and understand its structure.
+- Inspect and understand the structure of the raw employee dataset.
 - Identify missing values, duplicate records, inconsistent formats, and invalid entries.
 - Assess the extent of the identified data quality issues.
 - Clean and standardise employee information.
 - Split combined columns into separate, meaningful fields.
 - Apply appropriate data types to the dataset columns.
 - Validate the cleaned dataset to assess the effectiveness of the cleaning process.
-- Document the cleaning decisions, transformations, and validation activities.
+- Compare the data quality of the original and cleaned datasets.
 
 ## 3. Dataset Overview
 
-The dataset used for this project was the **Messy Employee Dataset**, obtained from Kaggle. It is a synthetic HR dataset containing employee-related information.
+The dataset used for this project is the **Messy Employee Dataset**, obtained from Kaggle. It is a synthetic HR dataset containing employee-related information.
 
-The original dataset consisted of 1,020 records and 12 columns.
+**Dataset source:** [Messy Employee Dataset – Kaggle](https://www.kaggle.com/datasets/desolution01/messy-employee-dataset)
+
+### Dataset Information
+
+| Description | Details |
+|---|---|
+| Dataset Name | Messy Employee Dataset |
+| Dataset Type | Synthetic HR Employee Data |
+| Original Records | 1,020 |
+| Original Columns | 12 |
+| Final Columns | 13 |
+| Data Source | Kaggle |
+| Tools Used | Microsoft Excel and Power Query |
 
 ### Original Dataset Columns
 
-| Column Name | Description |
-|---|---|
-| Employee_ID | Unique identifier assigned to each employee |
-| First_Name | Employee's first name |
-| Last_Name | Employee's last name |
-| Age | Employee's age |
-| Department_Region | Combined department and region information |
-| Status | Employee status |
-| Join_Date | Employee's joining date |
-| Salary | Employee salary information |
-| Email | Employee email address |
-| Phone | Employee phone number |
-| Performance_Score | Employee performance rating |
-| Remote_Work | Indicates whether an employee works remotely |
+The original dataset contained the following 12 columns:
+
+1. Employee_ID
+2. First_Name
+3. Last_Name
+4. Age
+5. Department_Region
+6. Status
+7. Join_Date
+8. Salary
+9. Email
+10. Phone
+11. Performance_Score
+12. Remote_Work
 
 During the cleaning process, the `Department_Region` column was split into two separate columns: `Department` and `Region`.
 
-As a result, the cleaned dataset contains **13 columns**.
+This resulted in a final dataset containing 13 columns.
 
-## 4. Data Quality Assessment
+## 4. Tools and Technologies
 
-An initial assessment was conducted using Microsoft Excel to identify and investigate data quality issues in the original dataset.
+### Microsoft Excel
+Used for initial data inspection, data quality assessment, and validation.
+
+Key skills applied:
+- Data inspection and profiling.
+- Identifying missing values.
+- Identifying duplicate records.
+- Using COUNTIF and COUNTBLANK functions.
+- Investigating invalid and inconsistent entries.
+- Documenting data quality findings.
+- Performing validation checks.
+
+### Power Query
+Used for cleaning, standardising, and transforming the employee dataset.
+
+Key skills applied:
+- Handling missing and invalid values.
+- Replacing invalid entries with null values.
+- Splitting columns.
+- Standardising text values.
+- Transforming data types.
+- Cleaning phone number values.
+- Preparing structured data for analysis.
+
+## 5. Data Quality Assessment
+
+An initial data quality assessment was performed using Microsoft Excel to identify issues in the original dataset before cleaning.
 
 The assessment covered missing values, duplicate records, inconsistent formats, invalid entries, and the general structure of the dataset.
 
-The following issues and observations were identified:
+### Data Quality Findings
 
-| Column | Data Quality Issue / Observation | Affected Records |
+| Column | Identified Issue / Observation | Affected Records |
 |---|---|---:|
-| Employee_ID | No missing or duplicate employee IDs identified | 0 |
+| Employee_ID | No missing or duplicate IDs identified | 0 |
 | First_Name | No missing values identified | 0 |
 | Last_Name | No missing values identified | 0 |
 | Age | Missing values identified | 211 |
-| Department_Region | Department and region information combined in one column | 1,020 |
-| Status | Contains employee status categories such as Active, Inactive, and Pending | Reviewed |
-| Join_Date | Date values required consistency checks and standardisation | Reviewed |
+| Department_Region | Department and region combined in one column | 1,020 |
+| Status | Contains Active, Inactive, and Pending categories | Reviewed |
+| Join_Date | Date values required consistency checks | Reviewed |
 | Salary | Invalid `N/A` text entries identified | 24 |
 | Email | No missing values or duplicate email entries identified | 0 |
 | Phone | Negative phone number values identified | 1,020 |
-| Performance_Score | Contains performance rating categories requiring consistency checks | Reviewed |
+| Performance_Score | Contains different performance rating categories | Reviewed |
 | Remote_Work | Contains Boolean values (TRUE/FALSE) | Reviewed |
 
-### Key Assessment Findings
+### Key Findings
 
-- **Missing Age values:** 211 records had missing Age values.
+- **Missing Age values:** 211 records contained missing Age values.
 - **Invalid Salary entries:** 24 records contained `N/A` instead of numerical salary values.
-- **Combined column:** All 1,020 records contained department and region information in a single column.
-- **Phone number values:** All 1,020 phone entries were identified with negative signs and required standardisation.
+- **Combined Department and Region:** All 1,020 records contained department and region information in one column.
+- **Phone number values:** All 1,020 phone entries were identified with negative signs.
 - **Employee identifiers:** No missing or duplicate Employee_ID values were identified.
 - **Duplicate records:** No exact duplicate rows were identified during the assessment.
 - **Text and date consistency:** Relevant text fields and date values were reviewed for standardisation.
 
-The findings were documented in the Data Quality Assessment worksheet, together with the proposed cleaning actions.
+The findings and proposed cleaning actions were documented in the Data Quality Assessment worksheet.
 
-## 5. Data Cleaning and Transformation
+## 6. Project Files & Data Preview
+
+This section presents the key datasets and working files used and produced during the data cleaning process.
+
+### 6.1 Raw Employee Dataset
+
+The original employee dataset obtained from Kaggle before cleaning or transformation.
+
+![Raw Employee Dataset](images/Raw_Employee_Dataset.png)
+
+### 6.2 Data Quality Assessment
+
+The Excel worksheet documenting the identified data quality issues, affected records, proposed actions, and cleaning decisions.
+
+![Data Quality Assessment](images/Data_Quality_Assessment.png)
+
+### 6.3 Cleaned Employee Dataset
+
+The structured and standardised employee dataset produced after cleaning and transformation using Power Query.
+
+![Cleaned Employee Dataset](images/Cleaned_Employee_Dataset.png)
+
+*Note: The images above are preview placeholders. Replace the paths with the actual image filenames and folders uploaded to this repository.*
+
+## 7. Data Cleaning and Transformation
 
 The cleaning and transformation process was carried out using Microsoft Excel and Power Query.
 
 The following actions were performed:
 
-### 5.1 Handling Missing Age Values
+### 7.1 Handling Missing Age Values
 
 A total of 211 missing values were identified in the Age column.
 
-These values were retained as blanks because the actual ages could not be determined from the available dataset. No assumptions or invented values were introduced.
+These values were retained as blanks because the actual ages could not be determined from the available dataset. No assumptions or unsupported values were introduced.
 
-### 5.2 Cleaning Salary Values
+### 7.2 Cleaning Salary Values
 
 The Salary column contained 24 entries recorded as `N/A`.
 
@@ -105,7 +165,7 @@ These invalid text entries were converted to null values to ensure that the colu
 
 The affected employee records were retained rather than deleted.
 
-### 5.3 Splitting Department and Region
+### 7.3 Splitting Department and Region
 
 The original `Department_Region` column contained two pieces of information in one field.
 
@@ -116,27 +176,27 @@ Power Query was used to split the column into two separate columns:
 
 This improved the structure of the dataset and made the information easier to filter, group, and analyse independently.
 
-### 5.4 Standardising Employee Names and Email Addresses
+### 7.4 Standardising Employee Names and Email Addresses
 
-Text standardisation was applied to the relevant fields.
+Text standardisation was applied to relevant fields.
 
 - Employee names were cleaned and standardised using consistent capitalisation.
 - Email addresses were converted to lowercase.
 - Relevant text values were reviewed for unnecessary spaces and inconsistencies.
 
-### 5.5 Standardising Phone Numbers
+### 7.5 Standardising Phone Numbers
 
 The phone number values originally contained negative signs.
 
 The negative signs were removed as part of the standardisation process, and the Phone column was treated as text to preserve phone number formatting and prevent unwanted numerical calculations.
 
-### 5.6 Standardising Join_Date
+### 7.6 Standardising Join_Date
 
 The Join_Date column was reviewed and standardised to provide a consistent date representation.
 
 The column was assigned an appropriate date data type to support date-related operations and future analysis.
 
-### 5.7 Correcting Data Types
+### 7.7 Correcting Data Types
 
 Appropriate data types were assigned to the relevant columns.
 
@@ -150,78 +210,65 @@ Appropriate data types were assigned to the relevant columns.
 | Region | Text |
 | Status | Text |
 | Join_Date | Date |
-| Salary | Number |
+| Salary | Decimal Number |
 | Email | Text |
 | Phone | Text |
 | Performance_Score | Text |
 | Remote_Work | Boolean |
 
-This helped improve consistency and ensured that the columns were structured appropriately for their intended use.
-
-## 6. Data Validation and Quality Control
+## 8. Data Validation and Quality Control
 
 After the cleaning and transformation process, validation checks were performed to assess the quality and consistency of the resulting dataset.
 
-The validation process focused on confirming that the cleaning actions had been applied correctly and that the dataset retained its expected structure.
+The validation process focused on the following areas:
 
-The following checks were considered:
+- **Employee ID validation:** Checking for missing and duplicate Employee_ID values.
+- **Missing values validation:** Confirming that the 211 missing Age values were retained as blanks and that the 24 invalid Salary entries were converted to null values.
+- **Duplicate validation:** Checking for exact duplicate rows and duplicate Employee_ID values.
+- **Department and Region validation:** Confirming that the combined column was successfully split into two separate fields.
+- **Salary validation:** Checking that the available salary values were numerical and that invalid `N/A` entries no longer remained.
+- **Phone number validation:** Checking that the unwanted negative signs were removed and that phone values were stored as text.
+- **Date validation:** Checking that Join_Date values were recognised as dates and consistently represented.
+- **Text standardisation validation:** Reviewing names, email addresses, and categorical fields for formatting inconsistencies.
+- **Data type validation:** Confirming that the columns had appropriate data types.
+- **Record count validation:** Comparing the original and cleaned datasets to ensure that the expected employee records were retained.
 
-- Confirming that the cleaned dataset retained all 1,020 employee records.
-- Checking that Employee_ID values remained complete and unique.
-- Rechecking the Age column to confirm that the 211 missing values were retained as blanks.
-- Checking that the 24 invalid `N/A` Salary entries had been converted to null values.
-- Confirming that the Department and Region columns were successfully separated.
-- Checking that negative signs were no longer present in the standardised Phone values.
-- Reviewing the consistency of employee names, email addresses, and categorical fields.
-- Confirming that the relevant columns had appropriate data types.
-- Checking for duplicate records after the cleaning process.
+These checks were intended to confirm that the cleaning activities improved the dataset without introducing unintended changes.
 
-The validation process helped establish whether the dataset had been cleaned and structured according to the decisions documented during the assessment.
+## 9. Before-and-After Data Quality Summary
 
-## 7. Tools and Skills Applied
+A before-and-after comparison was prepared to demonstrate the changes made during the cleaning process.
 
-### Microsoft Excel
+The summary compares the original dataset with the cleaned dataset across key data quality indicators.
 
-Excel was used for the initial inspection, data quality assessment, and validation activities.
+| Data Quality Metric | Before Cleaning | After Cleaning |
+|---|---:|---:|
+| Total Records | 1,020 | 1,020 |
+| Total Columns | 12 | 13 |
+| Missing Age Values | 211 | 211 |
+| Invalid Salary N/A Entries | 24 | 0 |
+| Exact Duplicate Rows | 0 | 0 |
+| Duplicate Employee_IDs | 0 | 0 |
+| Combined Department_Region Column | 1 | 0 |
+| Separate Department and Region Columns | 0 | 2 |
+| Negative Phone Values | 1,020 | 0 |
 
-Key skills applied included:
+*The after-cleaning figures should be confirmed against the completed validation checks before publication. The missing Age values were intentionally retained, while the Salary N/A entries were converted to null values.*
 
-- Data inspection and profiling.
-- Identifying missing values.
-- Identifying duplicate records.
-- Using COUNTIF and COUNTBLANK for data quality checks.
-- Investigating invalid and inconsistent entries.
-- Documenting data quality findings.
-- Performing validation checks.
-
-### Power Query
-
-Power Query was used for the data cleaning and transformation process.
-
-Key skills applied included:
-
-- Removing and replacing invalid values.
-- Handling null values.
-- Splitting columns.
-- Standardising text values.
-- Transforming data types.
-- Cleaning and standardising phone number values.
-- Preparing a structured dataset for further analysis.
-
-## 8. Project Outcomes and Business Relevance
+## 10. Project Outcomes and Business Relevance
 
 The project improved the structure, consistency, and usability of the original employee dataset.
 
-The major outcomes included:
+### Key Outcomes
 
-- A more structured employee dataset with 13 columns.
-- Separate Department and Region fields for easier categorisation.
-- Invalid Salary text entries converted to null values.
-- Missing Age values retained transparently rather than replaced with unsupported estimates.
+- Improved the structure of the employee dataset from 12 to 13 columns.
+- Separated Department and Region into independent fields.
+- Converted invalid Salary text entries into null values.
+- Retained missing Age values transparently rather than introducing unsupported estimates.
 - Standardised employee names and email capitalisation.
-- Standardised phone number values stored as text.
+- Standardised phone number values and stored them as text.
 - Improved consistency of date values and column data types.
-- Validation checks to assess the quality of the cleaned dataset.
+- Applied validation checks to assess the quality of the cleaned dataset.
 
 ### Business Relevance
 
@@ -235,9 +282,9 @@ A well-prepared employee dataset can support future HR activities and analysis, 
 - Remote work analysis.
 - Employee record management and reporting.
 
-By improving the quality of the underlying data, this project demonstrates the importance of data cleaning and preparation before carrying out meaningful analysis or making data-driven decisions.
+Improving the quality of the underlying data is an important step towards reliable HR reporting and data-driven decision-making.
 
-## 9. Final Project Deliverables
+## 11. Project Deliverables
 
 The project consists of the following four deliverables:
 
@@ -246,13 +293,13 @@ The project consists of the following four deliverables:
 3. **Cleaned Employee Dataset:** The structured and standardised employee dataset produced through Power Query.
 4. **Before-and-After Data Quality Summary:** An Excel summary comparing the data quality of the original dataset with the cleaned dataset.
 
-## 10. Conclusion
+## 12. Conclusion
 
-This project provided practical experience in assessing, cleaning, transforming, and validating a real-world-style HR dataset.
+This project provided practical experience in assessing, cleaning, transforming, and validating a messy HR employee dataset.
 
 Using Microsoft Excel and Power Query, I identified data quality issues, applied appropriate cleaning techniques, standardised employee information, and improved the overall structure of the dataset.
 
-The project also reinforced the importance of making evidence-based cleaning decisions, retaining records where appropriate, handling missing information transparently, and validating data after transformation.
+The project also reinforced the importance of making evidence-based cleaning decisions, handling missing information transparently, documenting transformation steps, and validating data after cleaning.
 
 The final cleaned dataset provides a more structured foundation for future HR analysis and reporting.
 
