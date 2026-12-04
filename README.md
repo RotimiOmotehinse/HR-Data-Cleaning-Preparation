@@ -144,6 +144,8 @@ The structured and standardised employee dataset produced after cleaning and tra
 ![Cleaned Employee Dataset](https://github.com/user-attachments/assets/278baf1d-47e4-4202-95d3-fd2b2af52950)
 
 
+
+
 ## 7. Data Cleaning and Transformation
 
 The cleaning and transformation process was carried out using Microsoft Excel and Power Query.
